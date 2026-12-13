@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://127.0.0.1:3306/jdbc_only_practice
+db.user=root
+db.pass=YOUR_DB_PASS
