@@ -1,0 +1,38 @@
+# ---- IDE and project files (Eclipse, IntelliJ IDEA, VS Code) ----
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+Servers/
+
+# ---- Build output ----
+bin/
+build/
+target/
+out/
+*.class
+*.war
+*.jar
+*.log
+
+# ---- Private or risky files: never commit these ----
+# (for Spring Boot, commit a copy named application.properties.example with fake values instead)
+application.properties
+application-*.properties
+.env
+*.env
+*.csv
+*.zip
+*.pem
+*.key
+
+# ---- Windows junk ----
+Thumbs.db
+desktop.ini
+
+# ---- Database logins (a copy named db.properties.example with fake values IS uploaded) ----
+db.properties
+hibernate.properties
